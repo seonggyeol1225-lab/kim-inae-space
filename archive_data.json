@@ -1,4 +1,390 @@
 {
-  "updatedAt": "2026-12-14",
-  "articles": []
+  "updatedAt": "2026-12-14 04:49 UTC",
+  "articles": [
+    {
+      "id": "epmc-PMC13650013",
+      "category": "paper",
+      "source": "Front Microbiol",
+      "date": "2026-10-10",
+      "titleKo": "[매일 자동 수집 · 항생제 내성] Editorial: Evolution of antimicrobial resistance in intracellular bacterial pathogens: a genomic and historical perspective",
+      "titleEn": "Editorial: Evolution of antimicrobial resistance in intracellular bacterial pathogens: a genomic and historical perspective",
+      "authors": "Karthik K, Dadar M, Anbazhagan S, Cloeckaert A.",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13650013",
+      "summaryKo": "Front Microbiol에 최근 등재된 항생제 내성 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Front Microbiol, 2026-10-10). Editorial: Evolution of antimicrobial resistance in intracellular bacterial pathogens: a genomic and historical perspective.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-42962994",
+      "category": "paper",
+      "source": "Int J Infect Dis",
+      "date": "2026-10-30",
+      "titleKo": "[매일 자동 수집 · 폐결핵·결핵균/마이코박테리아] Epidemiology of multidrug-resistant Mycobacterium tuberculosis and performance of molecular genotypic drug susceptibility testing in Papua New Guinea, 2022-2023",
+      "titleEn": "Epidemiology of multidrug-resistant Mycobacterium tuberculosis and performance of molecular genotypic drug susceptibility testing in Papua New Guinea, 2022-2023",
+      "authors": "Isom K, Thomson TN, Dume J, Banamu J, Yawenuli I, Wycliffe O, Menue P, Muhi S, Lane CR, Pandey S, Coulter C, Howden BP, Porau W.",
+      "doi": "10.1016/j.ijid.2026.109211",
+      "url": "https://doi.org/10.1016/j.ijid.2026.109211",
+      "summaryKo": "Int J Infect Dis에 최근 등재된 폐결핵·결핵균/마이코박테리아 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Int J Infect Dis, 2026-10-30). Epidemiology of multidrug-resistant Mycobacterium tuberculosis and performance of molecular genotypic drug susceptibility testing in Papua New Guinea, 2022-2023.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵",
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-43154469",
+      "category": "paper",
+      "source": "Clin Microbiol Infect",
+      "date": "2028-07-17",
+      "titleKo": "[매일 자동 수집 · 미생물학] Commercial multiplex PCR assays for gastrointestinal pathogens: diagnostic performance, clinical utility and practical limitations",
+      "titleEn": "Commercial multiplex PCR assays for gastrointestinal pathogens: diagnostic performance, clinical utility and practical limitations",
+      "authors": "Knetsch CW, Terveer EM, Wessels E.",
+      "doi": "10.1016/j.cmi.2026.07.024",
+      "url": "https://doi.org/10.1016/j.cmi.2026.07.024",
+      "summaryKo": "Clin Microbiol Infect에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Clin Microbiol Infect, 2028-07-17). Commercial multiplex PCR assays for gastrointestinal pathogens: diagnostic performance, clinical utility and practical limitations.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "임상·진단"
+      ]
+    },
+    {
+      "id": "epmc-42718568",
+      "category": "paper",
+      "source": "Front Cell Infect Microbiol",
+      "date": "2026-08-26",
+      "titleKo": "[매일 자동 수집 · 항생제 내성] Beyond antibiotics: artificial intelligence-enabled anti-infective ecosystems for next-generation precision therapeutics against antimicrobial resistance",
+      "titleEn": "Beyond antibiotics: artificial intelligence-enabled anti-infective ecosystems for next-generation precision therapeutics against antimicrobial resistance",
+      "authors": "Pattapulavar V, Ramanujam S, Badmanathan R, Christopher JG.",
+      "doi": "10.3389/fcimb.2026.1897057",
+      "url": "https://doi.org/10.3389/fcimb.2026.1897057",
+      "summaryKo": "Front Cell Infect Microbiol에 최근 등재된 항생제 내성 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Front Cell Infect Microbiol, 2026-08-26). Beyond antibiotics: artificial intelligence-enabled anti-infective ecosystems for next-generation precision therapeutics against antimicrobial resistance.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-42044525",
+      "category": "paper",
+      "source": "Microbiol Resour Announc",
+      "date": "2026-04-27",
+      "titleKo": "[매일 자동 수집 · 폐결핵·결핵균/마이코박테리아] Mycobacteria Amplicon Sequencing Tool: automated resistance prediction and lineage classification for &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt;",
+      "titleEn": "Mycobacteria Amplicon Sequencing Tool: automated resistance prediction and lineage classification for &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt;",
+      "authors": "Olawoye IB, Fedorov M, Petit RA, Guthrie JL.",
+      "doi": "10.1128/mra.00032-26",
+      "url": "https://doi.org/10.1128/mra.00032-26",
+      "summaryKo": "Microbiol Resour Announc에 최근 등재된 폐결핵·결핵균/마이코박테리아 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Microbiol Resour Announc, 2026-04-27). Mycobacteria Amplicon Sequencing Tool: automated resistance prediction and lineage classification for &lt;i&gt;Mycobacterium tuberculosis&lt;/i&gt;.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵",
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-43126176",
+      "category": "paper",
+      "source": "Lancet Microbe",
+      "date": "2026-12-02",
+      "titleKo": "[매일 자동 수집 · 폐결핵·결핵균/마이코박테리아] Catalogues of resistance-associated genetic variants for Mycobacterium tuberculosis surveillance: an automated computational framework",
+      "titleEn": "Catalogues of resistance-associated genetic variants for Mycobacterium tuberculosis surveillance: an automated computational framework",
+      "authors": "Adlard D, Malone KM, Westhead J, Hunt M, Thai H, Colpus M, Turner RD, Omar SV, Eyre DW, Ismail N, Walker TM, Peto TEA, Crook DW, Iqbal Z, Fowler PW.",
+      "doi": "10.1016/j.lanmic.2026.101585",
+      "url": "https://doi.org/10.1016/j.lanmic.2026.101585",
+      "summaryKo": "Lancet Microbe에 최근 등재된 폐결핵·결핵균/마이코박테리아 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Lancet Microbe, 2026-12-02). Catalogues of resistance-associated genetic variants for Mycobacterium tuberculosis surveillance: an automated computational framework.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵",
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-43023524",
+      "category": "paper",
+      "source": "Curr Pharm Des",
+      "date": "2026-11-10",
+      "titleKo": "[매일 자동 수집 · 항생제 내성] Targeted Protein Degradation as a Novel Drug Discovery Platform for Antimicrobial Resistance: PROTACs, BacPROTACs, and Beyond",
+      "titleEn": "Targeted Protein Degradation as a Novel Drug Discovery Platform for Antimicrobial Resistance: PROTACs, BacPROTACs, and Beyond",
+      "authors": "Eker E, AlMatar M.",
+      "doi": "10.2174/0113816128531981261103073324",
+      "url": "https://doi.org/10.2174/0113816128531981261103073324",
+      "summaryKo": "Curr Pharm Des에 최근 등재된 항생제 내성 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Curr Pharm Des, 2026-11-10). Targeted Protein Degradation as a Novel Drug Discovery Platform for Antimicrobial Resistance: PROTACs, BacPROTACs, and Beyond.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-PMC13674086",
+      "category": "paper",
+      "source": "Front Cell Infect Microbiol",
+      "date": "2026-10-19",
+      "titleKo": "[매일 자동 수집 · 폐결핵·마이크로바이옴] Correction: Harnessing the gut microbiome to combat tuberculosis: a technological and clinical review",
+      "titleEn": "Correction: Harnessing the gut microbiome to combat tuberculosis: a technological and clinical review",
+      "authors": "Sun W, Xiao M, Ali S, Jin C, Khan A, Shakirullah, Ni R, An Y, Zhang M, Tian Y, Kaushik S, Zhang Y, Gong W.",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13674086",
+      "summaryKo": "Front Cell Infect Microbiol에 최근 등재된 폐결핵·마이크로바이옴 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Front Cell Infect Microbiol, 2026-10-19). Correction: Harnessing the gut microbiome to combat tuberculosis: a technological and clinical review.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵",
+        "마이크로바이옴"
+      ]
+    },
+    {
+      "id": "epmc-42979016",
+      "category": "paper",
+      "source": "Biosaf Health",
+      "date": "2026-07-21",
+      "titleKo": "[매일 자동 수집 · 미생물학] Evolving priorities in the WHO Bacterial Priority Pathogens List",
+      "titleEn": "Evolving priorities in the WHO Bacterial Priority Pathogens List",
+      "authors": "Ouyang Z, He W, He X, Jiao M, Feng Y, Wen Y.",
+      "doi": "10.1016/j.bsheal.2026.07.004",
+      "url": "https://doi.org/10.1016/j.bsheal.2026.07.004",
+      "summaryKo": "Biosaf Health에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Biosaf Health, 2026-07-21). Evolving priorities in the WHO Bacterial Priority Pathogens List.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "임상·진단"
+      ]
+    },
+    {
+      "id": "epmc-42685265",
+      "category": "paper",
+      "source": "Brief Bioinform",
+      "date": "2026-09-01",
+      "titleKo": "[매일 자동 수집 · 항생제 내성] AResKGLM: a graph-grounded language-model framework for interpretable multi-hop antimicrobial resistance reasoning",
+      "titleEn": "AResKGLM: a graph-grounded language-model framework for interpretable multi-hop antimicrobial resistance reasoning",
+      "authors": "Ren J, Yang Z, Liu W, Tat Alexander Ng M.",
+      "doi": "10.1093/bib/bbag456",
+      "url": "https://doi.org/10.1093/bib/bbag456",
+      "summaryKo": "Brief Bioinform에 최근 등재된 항생제 내성 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Brief Bioinform, 2026-09-01). AResKGLM: a graph-grounded language-model framework for interpretable multi-hop antimicrobial resistance reasoning.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-42792542",
+      "category": "paper",
+      "source": "Biology (Basel)",
+      "date": "2026-09-10",
+      "titleKo": "[매일 자동 수집 · 박테리오파지] Mapping Bacteriophage-Based Antimicrobial Research in Southeast Asia: A Bibliometric Analysis of Scientific Productivity, Knowledge Structure, and Emerging Research Pathways",
+      "titleEn": "Mapping Bacteriophage-Based Antimicrobial Research in Southeast Asia: A Bibliometric Analysis of Scientific Productivity, Knowledge Structure, and Emerging Research Pathways",
+      "authors": "Ong CJN, Cabalbag JN, Cruz JTP, Valderama TT, Roslin CR, Magtibay CM, Lonogan JKK, Libres AC, Matamis JG, Mamaat JER, Mortel FA, Bacalzo GD, Cabuhat KSP, de Leon CS, Nuevo JJM, Aguilan JR, Fortaleza JAG.",
+      "doi": "10.3390/biology15181596",
+      "url": "https://doi.org/10.3390/biology15181596",
+      "summaryKo": "Biology (Basel)에 최근 등재된 박테리오파지 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Biology (Basel), 2026-09-10). Mapping Bacteriophage-Based Antimicrobial Research in Southeast Asia: A Bibliometric Analysis of Scientific Productivity, Knowledge Structure, and Emerging Research Pathways.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성",
+        "박테리오파지"
+      ]
+    },
+    {
+      "id": "epmc-42599078",
+      "category": "paper",
+      "source": "mSphere",
+      "date": "2026-08-14",
+      "titleKo": "[매일 자동 수집 · 마이크로바이옴] Microbiome symbiosis, host-pathogen dynamics, and the search for new therapeutics: highlights from the Theobald Smith Society Spring 2026 Symposium",
+      "titleEn": "Microbiome symbiosis, host-pathogen dynamics, and the search for new therapeutics: highlights from the Theobald Smith Society Spring 2026 Symposium",
+      "authors": "Battaje RR, Skalenko KS, Han A, Abdujabbarova K, Boyd JM, Carabetta VJ, Yang JH, Yadavalli SS.",
+      "doi": "10.1128/msphere.00366-26",
+      "url": "https://doi.org/10.1128/msphere.00366-26",
+      "summaryKo": "mSphere에 최근 등재된 마이크로바이옴 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (mSphere, 2026-08-14). Microbiome symbiosis, host-pathogen dynamics, and the search for new therapeutics: highlights from the Theobald Smith Society Spring 2026 Symposium.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "마이크로바이옴"
+      ]
+    },
+    {
+      "id": "epmc-43075092",
+      "category": "paper",
+      "source": "Front Immunol",
+      "date": "2026-11-09",
+      "titleKo": "[매일 자동 수집 · 미생물학] Emerging anti-infective strategies based on host regulation and host-pathogen interactions",
+      "titleEn": "Emerging anti-infective strategies based on host regulation and host-pathogen interactions",
+      "authors": "Zhu J, Ren X, Wu L, Li Z, Sun Z, Yan L, Luo M, Chen H, Yin Y.",
+      "doi": "10.3389/fimmu.2026.1952413",
+      "url": "https://doi.org/10.3389/fimmu.2026.1952413",
+      "summaryKo": "Front Immunol에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Front Immunol, 2026-11-09). Emerging anti-infective strategies based on host regulation and host-pathogen interactions.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "임상·진단"
+      ]
+    },
+    {
+      "id": "epmc-43079578",
+      "category": "paper",
+      "source": "Antimicrob Resist Infect Control",
+      "date": "2026-08-30",
+      "titleKo": "[매일 자동 수집 · 항생제 내성] Change of the burden of infectious diseases and antimicrobial resistance in India: a systematic analysis for the Global Burden of Disease Study 2019 and 2021",
+      "titleEn": "Change of the burden of infectious diseases and antimicrobial resistance in India: a systematic analysis for the Global Burden of Disease Study 2019 and 2021",
+      "authors": "Chakrabartty A, Chatterjee M, Ganguli B.",
+      "doi": "10.1186/s13756-026-01808-6",
+      "url": "https://doi.org/10.1186/s13756-026-01808-6",
+      "summaryKo": "Antimicrob Resist Infect Control에 최근 등재된 항생제 내성 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Antimicrob Resist Infect Control, 2026-08-30). Change of the burden of infectious diseases and antimicrobial resistance in India: a systematic analysis for the Global Burden of Disease Study 2019 and 2021.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "항생제 내성"
+      ]
+    },
+    {
+      "id": "epmc-43177950",
+      "category": "paper",
+      "source": "Phage (New Rochelle)",
+      "date": "2026-10-07",
+      "titleKo": "[매일 자동 수집 · 박테리오파지] Bacteriophages at the Renal Allograft-Infection Interface: Where We Are and Where We Are Headed",
+      "titleEn": "Bacteriophages at the Renal Allograft-Infection Interface: Where We Are and Where We Are Headed",
+      "authors": "Chancharoenthana W, Kamolratanakul S, Traitanon O, Leelahavanichkul A, Tasanarong A.",
+      "doi": "10.1177/26416549261492864",
+      "url": "https://doi.org/10.1177/26416549261492864",
+      "summaryKo": "Phage (New Rochelle)에 최근 등재된 박테리오파지 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Phage (New Rochelle), 2026-10-07). Bacteriophages at the Renal Allograft-Infection Interface: Where We Are and Where We Are Headed.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "박테리오파지"
+      ]
+    },
+    {
+      "id": "epmc-42622428",
+      "category": "paper",
+      "source": "Microbiol Spectr",
+      "date": "2026-08-20",
+      "titleKo": "[매일 자동 수집 · 미생물학] Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture",
+      "titleEn": "Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture",
+      "authors": "Baker CS, Colpus M, Gentry J, Hall A, Roghi E, Webster H, Drummond B, Cooper R, Thai H, Westhead J, Turner R, Peto TEA, Fowler PW, Morgan M, Crook DW.",
+      "doi": "10.1128/spectrum.01402-26",
+      "url": "https://doi.org/10.1128/spectrum.01402-26",
+      "summaryKo": "Microbiol Spectr에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Microbiol Spectr, 2026-08-20). Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵"
+      ]
+    },
+    {
+      "id": "epmc-42815830",
+      "category": "paper",
+      "source": "J Glob Antimicrob Resist",
+      "date": "2026-09-30",
+      "titleKo": "[매일 자동 수집 · 폐결핵·결핵균/마이코박테리아] Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis",
+      "titleEn": "Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis",
+      "authors": "Yang R, Bao F, Chen Z, Wu H, Zhu L, Bao RA, Huang X, Peng L, Liu A.",
+      "doi": "10.1016/j.jgar.2026.09.010",
+      "url": "https://doi.org/10.1016/j.jgar.2026.09.010",
+      "summaryKo": "J Glob Antimicrob Resist에 최근 등재된 폐결핵·결핵균/마이코박테리아 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (J Glob Antimicrob Resist, 2026-09-30). Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵"
+      ]
+    },
+    {
+      "id": "epmc-43062023",
+      "category": "paper",
+      "source": "Microbiol Resour Announc",
+      "date": "2026-11-20",
+      "titleKo": "[매일 자동 수집 · 미생물학] Draft genome sequencing of &lt;i&gt;Burkholderia cenocepacia&lt;/i&gt; strain DC660 isolated from a chronically colonized patient with cystic fibrosis",
+      "titleEn": "Draft genome sequencing of &lt;i&gt;Burkholderia cenocepacia&lt;/i&gt; strain DC660 isolated from a chronically colonized patient with cystic fibrosis",
+      "authors": "Ellward GL, DeSear KE, Hachem A, Tuanyok A, Czyż DM.",
+      "doi": "10.1128/mra.01083-26",
+      "url": "https://doi.org/10.1128/mra.01083-26",
+      "summaryKo": "Microbiol Resour Announc에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Microbiol Resour Announc, 2026-11-20). Draft genome sequencing of &lt;i&gt;Burkholderia cenocepacia&lt;/i&gt; strain DC660 isolated from a chronically colonized patient with cystic fibrosis.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "임상·진단"
+      ]
+    },
+    {
+      "id": "epmc-42820682",
+      "category": "paper",
+      "source": "Microbiol Resour Announc",
+      "date": "2026-10-01",
+      "titleKo": "[매일 자동 수집 · 박테리오파지] Complete genome sequence of bacteriophage Aero_H33 targeting the aquaculture pathogen &lt;i&gt;Aeromonas jandaei&lt;/i&gt;",
+      "titleEn": "Complete genome sequence of bacteriophage Aero_H33 targeting the aquaculture pathogen &lt;i&gt;Aeromonas jandaei&lt;/i&gt;",
+      "authors": "Sivaprakasam S, Balasubramaniam HM, Tze Yan F, Michelle JiaMin L, Hassan Mohd M, Kumarasan Y, Jaya Jothi S, Marimuthu K, Parimannan S, Rajandas H.",
+      "doi": "10.1128/mra.00759-26",
+      "url": "https://doi.org/10.1128/mra.00759-26",
+      "summaryKo": "Microbiol Resour Announc에 최근 등재된 박테리오파지 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Microbiol Resour Announc, 2026-10-01). Complete genome sequence of bacteriophage Aero_H33 targeting the aquaculture pathogen &lt;i&gt;Aeromonas jandaei&lt;/i&gt;.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "박테리오파지"
+      ]
+    }
+  ]
 }
