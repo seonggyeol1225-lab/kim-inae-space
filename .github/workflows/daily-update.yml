@@ -1,0 +1,33 @@
+name: Daily Microbiology Archive Update
+
+on:
+  schedule:
+    # 매일 한국시간(KST) 오전 7시 (UTC 22:00) 자동 실행
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest microbiology, TB & stress granule papers
+        run: python3 scripts/fetch_daily_papers.py
+
+      - name: Commit updated archive (append-only)
+        run: |
+          git config user.name "KimInAeSpace Bot"
+          git config user.email "bot@kim-inae-space.local"
+          git add archive_data.json
+          git diff --staged --quiet || git commit -m "chore: daily microbiology archive update"
+          git push
