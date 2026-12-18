@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-17 22:27 UTC",
+  "updatedAt": "2026-12-18 22:26 UTC",
   "articles": [
+    {
+      "id": "epmc-PMC13879659",
+      "category": "paper",
+      "source": "JAC Antimicrob Resist",
+      "date": "2026-12-01",
+      "titleKo": "[매일 자동 수집 · 미생물학] High awareness, limited access: phage therapy in Italy from the perspective of infectious diseases physicians. A National Survey and Position Paper of the Italian Society of Infectious Diseases and Tropical Medicine",
+      "titleEn": "High awareness, limited access: phage therapy in Italy from the perspective of infectious diseases physicians. A National Survey and Position Paper of the Italian Society of Infectious Diseases and Tropical Medicine",
+      "authors": "Author list in original paper",
+      "doi": "",
+      "url": "https://europepmc.org/article/PMC/PMC13879659",
+      "summaryKo": "JAC Antimicrob Resist에 최근 등재된 미생물학 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (JAC Antimicrob Resist, 2026-12-01). High awareness, limited access: phage therapy in Italy from the perspective of infectious diseases physicians. A National Survey and Position Paper of the Italian Society of Infectious Diseases and Tropical Medicine.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "박테리오파지"
+      ]
+    },
     {
       "id": "epmc-43186927",
       "category": "paper",
