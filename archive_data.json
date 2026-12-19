@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-18 22:26 UTC",
+  "updatedAt": "2026-12-19 22:23 UTC",
   "articles": [
+    {
+      "id": "epmc-42879186",
+      "category": "paper",
+      "source": "J Infect Dis",
+      "date": "2026-12-01",
+      "titleKo": "[매일 자동 수집 · 폐결핵·결핵균/마이코박테리아] Activity of a 3-Phage Combination Against Mycobacterium tuberculosis in Disease-Relevant Conditions",
+      "titleEn": "Activity of a 3-Phage Combination Against Mycobacterium tuberculosis in Disease-Relevant Conditions",
+      "authors": "Janssen S, Larsen SE, Pozuelo Torres M, Beldjenna M, Guerrero Bustamante CA, Florian I, Smytheman T, Guo T, van Wijk RC, Hatfull GF, Diacon AH, Coler RN, van Ingen J.",
+      "doi": "10.1093/infdis/jiag516",
+      "url": "https://doi.org/10.1093/infdis/jiag516",
+      "summaryKo": "J Infect Dis에 최근 등재된 폐결핵·결핵균/마이코박테리아 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (J Infect Dis, 2026-12-01). Activity of a 3-Phage Combination Against Mycobacterium tuberculosis in Disease-Relevant Conditions.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵",
+        "박테리오파지"
+      ]
+    },
     {
       "id": "epmc-PMC13879659",
       "category": "paper",
