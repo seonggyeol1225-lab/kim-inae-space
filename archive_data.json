@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-20 22:37 UTC",
+  "updatedAt": "2026-12-21 22:31 UTC",
   "articles": [
+    {
+      "id": "epmc-43216313",
+      "category": "paper",
+      "source": "Diagn Microbiol Infect Dis",
+      "date": "2026-12-18",
+      "titleKo": "[매일 자동 수집 · 폐결핵] Nocardia infections in tuberculosis-suspected patients: prevalence, species distribution, and drug susceptibility patterns in Tehran, Iran",
+      "titleEn": "Nocardia infections in tuberculosis-suspected patients: prevalence, species distribution, and drug susceptibility patterns in Tehran, Iran",
+      "authors": "Rezaei S, Sakhaei F, Yaseri M, Mazaheri Nezhad Fard R, Fateh A.",
+      "doi": "10.1016/j.diagmicrobio.2026.117838",
+      "url": "https://doi.org/10.1016/j.diagmicrobio.2026.117838",
+      "summaryKo": "Diagn Microbiol Infect Dis에 최근 등재된 폐결핵 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (Diagn Microbiol Infect Dis, 2026-12-18). Nocardia infections in tuberculosis-suspected patients: prevalence, species distribution, and drug susceptibility patterns in Tehran, Iran.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵"
+      ]
+    },
     {
       "id": "epmc-42879186",
       "category": "paper",
