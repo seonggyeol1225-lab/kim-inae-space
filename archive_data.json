@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23 22:32 UTC",
+  "updatedAt": "2026-12-24 22:31 UTC",
   "articles": [
+    {
+      "id": "epmc-43215644",
+      "category": "paper",
+      "source": "J Infect Dis",
+      "date": "2026-12-19",
+      "titleKo": "[매일 자동 수집 · 폐결핵] Wastewater-based Tuberculosis Epidemiology: A Scoping Review",
+      "titleEn": "Wastewater-based Tuberculosis Epidemiology: A Scoping Review",
+      "authors": "Carreras X, Salcedo A, Cardenas EV, Tariq W, Triana A, Wong HN, Sampson M, Marcos P, De La Torre JG, Alave J, Zulli A, Conforti S, Marra AR, Andrews J, Salinas JL.",
+      "doi": "10.1093/infdis/jiag607",
+      "url": "https://doi.org/10.1093/infdis/jiag607",
+      "summaryKo": "J Infect Dis에 최근 등재된 폐결핵 분야의 최신 영문 연구 논문입니다. '전문 한국어 번역 보기' 버튼으로 원문 전체를 한국어로 바로 읽을 수 있습니다.",
+      "summaryEn": "Auto-archived via Europe PMC (J Infect Dis, 2026-12-19). Wastewater-based Tuberculosis Epidemiology: A Scoping Review.",
+      "highlights": [
+        "GitHub Actions 매일 자동 수집으로 영구 아카이브에 추가된 최신 해외 논문",
+        "이전 모든 논문·메모·북마크를 유지한 채 누적 보존"
+      ],
+      "tags": [
+        "폐결핵"
+      ]
+    },
     {
       "id": "epmc-43216313",
       "category": "paper",
